@@ -18,3 +18,40 @@
   color: #c8d4d3;
   font-size: 0.9rem;
 }
+
+.rehearsal-demo .views:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.65rem;
+}
+
+.views button {
+  padding: 0.4rem 0.85rem;
+  min-height: 44px;
+  border: 1px solid #718780;
+  border-radius: 0.45rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.views button[aria-pressed="true"] {
+  border-color: #cffe6b;
+  background: #cffe6b;
+  color: #101a20;
+}
+
+.views button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+
+.downloads {
+  margin-top: 0.45rem;
+}
+
+.downloads a:first-of-type {
+  margin-inline-start: 0.4rem;
+}

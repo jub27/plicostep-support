@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PlicoStep Support</title><link rel="canonical" href="https://jub27.github.io/plicostep-support/"><link rel="stylesheet" href="style.css"><main>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PlicoStep Support</title><link rel="canonical" href="https://jub27.github.io/plicostep-support/"><link rel="stylesheet" href="style.css"><script src="rehearsal.js" defer></script><main>
 <p class="brand">PLICOSTEP</p><h1>Rehearsal support</h1>
 <p>Plan a formation change, set each dancer’s counts and send the crew their practice videos.</p>
 <p><a href="https://apps.apple.com/app/apple-store/id6840604939?pt=129637389&amp;ct=app-support&amp;mt=8">View on the App Store</a></p>
 <p><a href="#ko" lang="ko">한국어 도움말</a></p>
-<h2 id="rehearsal-example">Watch an example rehearsal video</h2>
+<h2 id="rehearsal-example">Compare Ari’s track with the full team</h2>
 <figure class="rehearsal-demo">
-  <video controls playsinline preload="metadata" poster="afterglow-ari.jpg" width="1080" height="1080" aria-describedby="afterglow-description">
-    <source src="afterglow-ari.mp4" type="video/mp4">
-    <a href="afterglow-ari.mp4">Download the Afterglow MP4</a>
-  </video>
-  <figcaption id="afterglow-description">In the bundled Afterglow routine, Ari is highlighted in green. Ari travels from count 2 to 7 in the first phrase, then from count 1 to 8 in the second. <a href="afterglow-ari.mp4">Download the silent MP4</a>.</figcaption>
+  <div class="views" role="group" aria-label="Rehearsal view" hidden>
+    <button type="button" aria-pressed="true" aria-controls="rehearsal-en" data-video="afterglow-ari-en.mp4" data-poster="afterglow-ari-en.jpg">Ari’s track</button>
+    <button type="button" aria-pressed="false" aria-controls="rehearsal-en" data-video="afterglow-team-en.mp4" data-poster="afterglow-team-en.jpg">Full team</button>
+  </div>
+  <video id="rehearsal-en" controls playsinline preload="none" poster="afterglow-ari-en.jpg" src="afterglow-ari-en.mp4" width="1080" height="1080" aria-label="Afterglow rehearsal" aria-describedby="afterglow-description"></video>
+  <figcaption id="afterglow-description">
+    Follow Ari in green, then switch to the full team to see where the other dancers are on the same count.
+    <div class="downloads">Download MP4 <a href="afterglow-ari-en.mp4" download>Ari’s track</a> · <a href="afterglow-team-en.mp4" download>Full team</a></div>
+  </figcaption>
 </figure>
 <p><a href="https://apps.apple.com/us/app/plicostep/id6840604939?ppid=da99a690-b1c2-449d-a87f-55b460c1a172&amp;ct=plicostep-solo-support&amp;pt=129637389">See solo rehearsal on the App Store</a></p>
 <h2>Build a phrase</h2><p>Open Routines and choose New routine. Name your dancers, then drag their markers into the first and second formations. Use Draw path to trace a selected dancer’s route to the next formation. Each transition lasts eight counts.</p>
@@ -41,14 +45,18 @@
     <li><strong>리허설 재생</strong>을 눌러 동선을 확인하세요. 중간에 멈추려면 <strong>일시 정지</strong>를 누르고, 편집으로 돌아가려면 <strong>편집으로 돌아가기</strong>를 누르세요.</li>
     <li>편집 화면에서 <strong>영상 내보내기</strong>를 누르세요. <strong>강조 대상</strong>에서 <strong lang="en">Ari</strong>의 트랙을 고르고 <strong>영상 만들기</strong>를 누르세요. 생성이 끝나면 <strong>영상 공유</strong>로 무음 MP4를 저장하거나 공유할 수 있습니다.</li>
   </ol>
-  <h3 id="rehearsal-example-ko">리허설 영상 예시</h3>
-  <p id="afterglow-language-ko">PlicoStep 한국어판에서 만든 무음 MP4입니다.</p>
+  <h3 id="rehearsal-example-ko">Ari의 개인 동선과 팀 대형 비교</h3>
   <figure class="rehearsal-demo">
-    <video controls playsinline preload="none" poster="afterglow-ari-ko.png" width="1080" height="1080" aria-label="Afterglow 한국어 개인 리허설 예시 영상" aria-describedby="afterglow-language-ko afterglow-description-ko">
-      <source src="afterglow-ari-ko.mp4" type="video/mp4">
-    </video>
+    <div class="views" role="group" aria-label="리허설 영상 선택" hidden>
+      <button type="button" aria-pressed="true" aria-controls="rehearsal-ko" data-video="afterglow-ari-ko.mp4" data-poster="afterglow-ari-ko.jpg">Ari 개인 동선</button>
+      <button type="button" aria-pressed="false" aria-controls="rehearsal-ko" data-video="afterglow-team-ko.mp4" data-poster="afterglow-team-ko.jpg">팀 전체</button>
+    </div>
+    <video id="rehearsal-ko" controls playsinline preload="none" poster="afterglow-ari-ko.jpg" src="afterglow-ari-ko.mp4" width="1080" height="1080" aria-label="Afterglow 리허설" aria-describedby="afterglow-description-ko"></video>
+    <figcaption id="afterglow-description-ko">
+      <span id="afterglow-language-ko">초록색으로 표시된 Ari를 따라가 보세요.</span> 팀 전체로 바꾸면 같은 카운트에서 다른 무용수들이 어디에 있는지 볼 수 있습니다.
+      <div class="downloads">MP4 다운로드 <a href="afterglow-ari-ko.mp4" download>Ari 개인 동선</a> · <a href="afterglow-team-ko.mp4" download>팀 전체</a></div>
+    </figcaption>
   </figure>
-  <p id="afterglow-description-ko"><a href="afterglow-ari-ko.mp4">한국어 Afterglow 예제 MP4 다운로드</a>. 예제 루틴에서 가상 무용수 Ari의 동선을 초록색으로 표시하고, 출발·도착 카운트와 입력한 개인 큐를 함께 보여 줍니다.</p>
   <p><a href="https://apps.apple.com/kr/app/plicostep-%EC%95%88%EB%AC%B4-%EB%8F%99%EC%84%A0-%ED%94%8C%EB%9E%98%EB%84%88/id6840604939?ppid=da99a690-b1c2-449d-a87f-55b460c1a172&amp;pt=129637389&amp;ct=plicostep-solo-ko&amp;mt=8">App Store에서 개인 리허설 기능 보기</a></p>
   <p><a href="https://github.com/jub27/plicostep-support/issues/new">지원 요청 남기기</a>. 사용 중인 iOS 버전과 문제를 적어 주세요. 공개 게시판이므로 실명이나 비공개 연습 자료는 빼 주세요.</p>
   <p><a href="privacy.html#ko">한국어 개인정보 처리방침</a></p>
